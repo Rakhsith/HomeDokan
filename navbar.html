@@ -1,0 +1,256 @@
+<!-- Top Info Bar -->
+<div class="bg-success text-white py-2">
+    <div class="container">
+        <div class="d-flex justify-content-center align-items-center">
+            <p class="mb-0 small fw-semibold text-center">
+                🚚 Free delivery on orders above Rs. 499 | Fresh from farms daily
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Main Navbar -->
+<nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top shadow-sm">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold fs-3" href="index.html">
+            <span class="text-warning">HOME</span>
+            <span class="text-success">DOKAN</span>
+        </a>
+
+        <!-- Toggle -->
+        <button class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Menu -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <!-- Links -->
+            <ul class="navbar-nav mx-auto mb-3 mb-lg-0 text-center">
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="grocery.html">Grocery Items</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-semibold"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+                        Shop
+                    </a>
+
+                    <ul class="dropdown-menu border-0 shadow rounded-3">
+                        <li><a class="dropdown-item" href="products.html">All Products</a></li>
+                        <li><a class="dropdown-item" href="bestdeals.html">Best Deals</a></li>
+                        <li><a class="dropdown-item" href="grocery.html">Fresh Fruits & Vegetables</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Right Buttons -->
+            <div class="d-flex flex-column flex-lg-row align-items-center gap-2">
+
+                <!-- Account -->
+                <button class="btn btn-outline-success btn-sm rounded-pill px-3"
+                        type="button"
+                        id="accountBtn"
+                        data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+                    Account
+                </button>
+
+                <!-- Logout -->
+                <button class="btn btn-outline-danger btn-sm rounded-pill px-3 d-none"
+                        type="button"
+                        id="logoutBtn">
+                    Logout
+                </button>
+
+                <!-- Cart -->
+                <a href="cart.html"
+                   class="btn btn-warning btn-sm rounded-pill fw-semibold px-3">
+                    🛒 Cart
+                    <span class="badge text-bg-dark ms-1" id="cartCount">0</span>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow overflow-hidden">
+
+            <div class="modal-header bg-success text-white border-0">
+                <h5 class="modal-title fw-bold">Login</h5>
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body p-4">
+
+                <div class="mb-3">
+                    <label>Email</label>
+                    <input type="email"
+                           id="loginEmail"
+                           class="form-control"
+                           autocomplete="off">
+                </div>
+
+                <div class="mb-3">
+                    <label>Password</label>
+                    <input type="password"
+                           id="loginPass"
+                           class="form-control"
+                           autocomplete="new-password">
+                </div>
+
+                <button id="loginBtn"
+                        class="btn btn-success w-100 rounded-pill mb-3">
+                    Login
+                </button>
+
+                <div class="text-center">
+                    <small>
+                        New here?
+                        <a href="#"
+                           data-bs-dismiss="modal"
+                           data-bs-toggle="modal"
+                           data-bs-target="#signupModal"
+                           class="text-success fw-bold text-decoration-none">
+                            Create Account
+                        </a>
+                    </small>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Signup Modal -->
+<div class="modal fade" id="signupModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow overflow-hidden">
+
+            <div class="modal-header bg-warning border-0">
+                <h5 class="modal-title fw-bold">Create Account</h5>
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body p-4">
+
+                <div class="mb-3">
+                    <label>Full Name</label>
+                    <input type="text"
+                           id="signupName"
+                           class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label>Email</label>
+                    <input type="email"
+                           id="signupEmail"
+                           class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label>Password</label>
+                    <input type="password"
+                           id="signupPass"
+                           class="form-control">
+                </div>
+
+                <button id="signupBtn"
+                        class="btn btn-warning w-100 rounded-pill mb-3">
+                    Sign Up
+                </button>
+
+                <div class="text-center">
+                    <small>
+                        Already have an account?
+                        <a href="#"
+                           data-bs-dismiss="modal"
+                           data-bs-toggle="modal"
+                           data-bs-target="#loginModal"
+                           class="text-success fw-bold text-decoration-none">
+                            Login Here
+                        </a>
+                    </small>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Profile Modal -->
+<div class="modal fade" id="userProfileModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0 shadow">
+
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title">👤 My Profile</h5>
+                <button class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body text-center p-4">
+
+                <div id="profileAvatar"
+                     class="bg-success text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center"
+                     style="width:70px;height:70px;font-size:24px;">
+                    ?
+                </div>
+
+                <h4 id="profileName">-</h4>
+                <p id="profileEmail" class="text-muted">-</p>
+
+                <hr>
+
+                <div class="d-flex justify-content-between">
+                    <span>Member Since</span>
+                    <span id="profileJoined">-</span>
+                </div>
+
+                <div class="d-flex justify-content-between mt-2">
+                    <span>Cart Items</span>
+                    <span id="profileCartCount">0</span>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <button id="profileLogoutBtn"
+                        class="btn btn-outline-danger w-100 rounded-pill">
+                    Logout
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>

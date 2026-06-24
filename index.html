@@ -1,0 +1,285 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HomeDokan – Fresh Groceries Delivered</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .hero-img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .category-img {
+            width: 110px;
+            height: 100px;
+            object-fit: cover;
+        }
+
+        .product-img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                min-height: auto !important;
+                padding: 60px 0;
+                text-align: center;
+            }
+
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+
+            .hero-section p {
+                font-size: 1rem;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .category-card .card-body {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .category-img {
+                width: 100%;
+                max-width: 180px;
+                height: 130px;
+            }
+
+            .product-img {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+<div id="global-navbar"></div>
+
+<main class="flex-grow-1">
+
+    <!-- Hero -->
+    <section class="hero-section py-5 text-white"
+        style="background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=1400&auto=format&fit=crop&q=80') center/cover no-repeat;min-height:460px;display:flex;align-items:center;">
+
+        <div class="container">
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-6">
+                    <span class="badge text-bg-warning rounded-pill mb-3 px-3 py-2">
+                        🌿 Save 15–20% this week
+                    </span>
+
+                    <h1 class="fw-bold display-4 lh-sm">
+                        Farm Fresh Organic
+                        <span class="text-success">Vegetables</span>
+                    </h1>
+
+                    <p class="text-white-50 fs-5 mt-3">
+                        Order fresh fruits, vegetables, leafy greens and grocery essentials.
+                        Delivered from trusted farms to your doorstep.
+                    </p>
+
+                    <div class="d-flex flex-column flex-sm-row gap-2 mt-4 hero-buttons">
+                        <a href="products.html" class="btn btn-success rounded-pill px-4 py-2 fw-semibold">
+                            Shop Products
+                        </a>
+
+                        <a href="bestdeals.html" class="btn btn-outline-light rounded-pill px-4 py-2">
+                            View Deals
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?w=600&auto=format&fit=crop&q=80"
+                         class="img-fluid rounded-4 shadow-lg hero-img"
+                         alt="Fresh Basket">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card category-card border-0 rounded-4 h-100 bg-success-subtle shadow-sm">
+                        <div class="card-body d-flex align-items-center justify-content-between gap-3">
+                            <div>
+                                <p class="text-success fw-semibold mb-1 small">Fresh & Healthy</p>
+                                <h5 class="fw-bold text-success">Vegetables</h5>
+                                <a href="grocery.html" class="btn btn-dark btn-sm rounded-pill px-3">
+                                    Shop Now
+                                </a>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=300"
+                                class="rounded-4 category-img" alt="Vegetables">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card category-card border-0 rounded-4 h-100 bg-warning-subtle shadow-sm">
+                        <div class="card-body d-flex align-items-center justify-content-between gap-3">
+                            <div>
+                                <p class="text-warning fw-semibold mb-1 small">Sweet & Juicy</p>
+                                <h5 class="fw-bold text-warning">Fruits</h5>
+                                <a href="products.html" class="btn btn-dark btn-sm rounded-pill px-3">
+                                    Shop Now
+                                </a>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=300"
+                                class="rounded-4 category-img" alt="Fruits">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card category-card border-0 rounded-4 h-100 bg-success-subtle shadow-sm">
+                        <div class="card-body d-flex align-items-center justify-content-between gap-3">
+                            <div>
+                                <p class="text-success fw-semibold mb-1 small">Daily Essentials</p>
+                                <h5 class="fw-bold text-success">Organic Food</h5>
+                                <a href="products.html" class="btn btn-dark btn-sm rounded-pill px-3">
+                                    Shop Now
+                                </a>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300"
+                                class="rounded-4 category-img" alt="Organic food">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+                <div>
+                    <p class="text-uppercase fw-bold small text-warning mb-1">Popular Picks</p>
+                    <h2 class="fw-bold mb-0">Featured Products</h2>
+                </div>
+
+                <a href="products.html" class="btn btn-outline-success rounded-pill">
+                    View All Products
+                </a>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Product 1 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 rounded-4 h-100 shadow-sm">
+                        <span class="badge text-bg-danger position-absolute m-3">20% OFF</span>
+                        <img src="https://images.unsplash.com/photo-1561136594-7f68413baa99?w=500"
+                             class="card-img-top rounded-top-4 product-img">
+                        <div class="card-body">
+                            <small class="text-muted">Organic</small>
+                            <h5 class="fw-bold">Organic Tomato</h5>
+                            <p class="text-warning">★★★★★</p>
+                            <p><span class="text-success fw-bold">Rs. 49</span> <del>Rs. 65</del></p>
+                            <button class="btn btn-success rounded-pill w-100 add-to-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 rounded-4 h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=500"
+                             class="card-img-top rounded-top-4 product-img">
+                        <div class="card-body">
+                            <small class="text-muted">Fresh Fruits</small>
+                            <h5 class="fw-bold">Strawberry</h5>
+                            <p class="text-warning">★★★★★</p>
+                            <p><span class="text-success fw-bold">Rs. 120</span></p>
+                            <button class="btn btn-success rounded-pill w-100 add-to-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 rounded-4 h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?w=500"
+                             class="card-img-top rounded-top-4 product-img">
+                        <div class="card-body">
+                            <small class="text-muted">Vegetables</small>
+                            <h5 class="fw-bold">Fresh Basket</h5>
+                            <p class="text-warning">★★★★☆</p>
+                            <p><span class="text-success fw-bold">Rs. 249</span></p>
+                            <button class="btn btn-success rounded-pill w-100 add-to-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 rounded-4 h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1678942946279-c83e37f32304?w=600"
+                             class="card-img-top rounded-top-4 product-img">
+                        <div class="card-body">
+                            <small class="text-muted">Fresh Fruits</small>
+                            <h5 class="fw-bold">Green Apples</h5>
+                            <p class="text-warning">★★★★★</p>
+                            <p><span class="text-success fw-bold">Rs. 180</span></p>
+                            <button class="btn btn-success rounded-pill w-100 add-to-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<div id="global-footer"></div>
+
+<script>
+function injectLayout(elementId, filePath) {
+    fetch(filePath)
+        .then(response => {
+            if (!response.ok) throw new Error('Failed to load ' + filePath);
+            return response.text();
+        })
+        .then(data => {
+            document.getElementById(elementId).innerHTML = data;
+        })
+        .catch(error => console.error(error));
+}
+
+injectLayout('global-navbar', 'navbar.html');
+injectLayout('global-footer', 'footer.html');
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>

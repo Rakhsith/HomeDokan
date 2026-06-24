@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us | HomeDokan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<div id="global-navbar"></div>
+
+<main class="flex-grow-1">
+
+    <!-- Hero -->
+    <section class="py-5 text-white"
+        style="background:linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.48)),
+        url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1400&auto=format&fit=crop&q=80') center/cover no-repeat;
+        min-height:420px;display:flex;align-items:center;">
+
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="badge text-bg-success rounded-pill mb-3 px-3 py-2">
+                        About HomeDokan
+                    </span>
+                    <h1 class="fw-bold display-5 lh-sm">
+                        Fresh food from trusted farms to your home.
+                    </h1>
+                    <p class="text-white-50 fs-5 mb-0">
+                        We make everyday grocery shopping simpler — with farm-fresh produce,
+                        fair prices and quick local delivery.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-5">
+        <div class="container">
+            <div id="missionVision" class="row g-4 mb-5"></div>
+            <div id="statsSection" class="row text-center g-4"></div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <p class="text-uppercase fw-bold small text-success mb-1">Our Advantages</p>
+            <h2 class="fw-bold mb-4">Why Choose HomeDokan</h2>
+            <div id="advantagesSection" class="row g-4"></div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <p class="text-uppercase fw-bold small text-success mb-1">Simple Process</p>
+                <h2 class="fw-bold">How HomeDokan Works</h2>
+            </div>
+            <div id="stepsSection" class="row g-4 text-center"></div>
+        </div>
+    </section>
+
+    <!-- Meet Our Team -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-4">
+                <p class="text-uppercase fw-bold small text-success mb-1">The People</p>
+                <h2 class="fw-bold">Meet Our Team</h2>
+            </div>
+            <div id="teamSection" class="row g-4 text-center"></div>
+        </div>
+    </section>
+
+</main>
+
+<div id="global-footer"></div>
+
+<script>
+// Layout injection
+function injectLayout(elementId, filePath) {
+    fetch(filePath)
+    .then(response => {
+        if (!response.ok) throw new Error('Failed to load ' + filePath);
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById(elementId).innerHTML = data;
+    })
+    .catch(error => console.error(error));
+}
+
+injectLayout('global-navbar', 'navbar.html');
+injectLayout('global-footer', 'footer.html');
+
+
+// Mission & Vision
+let missionData = [
+    {
+        icon: "🎯",
+        title: "Our Mission",
+        desc: "To provide fresh, healthy and affordable groceries to every home — sourced directly from local farm partners and delivered with care."
+    },
+    {
+        icon: "🌟",
+        title: "Our Vision",
+        desc: "To become the most trusted online grocery delivery platform in our region, setting new standards for freshness, speed and customer satisfaction."
+    }
+];
+
+missionData.forEach(item => {
+    document.getElementById("missionVision").innerHTML += `
+        <div class="col-md-6">
+            <div class="card border-0 rounded-4 h-100 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="fs-1 mb-3">${item.icon}</div>
+                    <h3 class="text-success fw-bold">${item.title}</h3>
+                    <p class="text-muted mb-0">${item.desc}</p>
+                </div>
+            </div>
+        </div>
+    `;
+});
+
+
+// Stats
+let stats = [
+    ["500+", "Farm Products"],
+    ["1000+", "Happy Customers"],
+    ["50+", "Farm Partners"],
+    ["30 min", "Avg. Delivery"]
+];
+
+stats.forEach(stat => {
+    document.getElementById("statsSection").innerHTML += `
+        <div class="col-6 col-lg-3">
+            <div class="card p-4 rounded-4 h-100 shadow-sm">
+                <h2 class="text-success fw-bold display-6">${stat[0]}</h2>
+                <p class="mb-0 text-muted">${stat[1]}</p>
+            </div>
+        </div>
+    `;
+});
+
+
+// Advantages
+let advantages = [
+    ["🌿", "100% Fresh Products", "Directly sourced from trusted farms. No cold storage, no chemicals."],
+    ["🚚", "Fast Delivery", "Quick delivery to your doorstep in 30–60 minutes across Coimbatore."],
+    ["💰", "Best Prices", "Fair prices, weekly deals and combo offers to save you money."]
+];
+
+advantages.forEach(item => {
+    document.getElementById("advantagesSection").innerHTML += `
+        <div class="col-md-4">
+            <div class="card p-4 rounded-4 h-100 shadow-sm">
+                <div class="fs-1 mb-3">${item[0]}</div>
+                <h4 class="fw-bold">${item[1]}</h4>
+                <p class="text-muted mb-0">${item[2]}</p>
+            </div>
+        </div>
+    `;
+});
+
+
+// Steps
+let steps = [
+    ["1", "Browse", "Explore 500+ fresh products from our store."],
+    ["2", "Add to Cart", "Pick your items and add them to your cart."],
+    ["3", "Checkout", "Login, review your order and confirm."],
+    ["4", "Delivered", "Fresh groceries at your door in 30 minutes."]
+];
+
+steps.forEach(step => {
+    document.getElementById("stepsSection").innerHTML += `
+        <div class="col-md-3">
+            <div class="card rounded-4 p-4 h-100 shadow-sm">
+                <div class="bg-success text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center fw-bold fs-4"
+                    style="width:60px;height:60px;">
+                    ${step[0]}
+                </div>
+                <h5 class="fw-bold">${step[1]}</h5>
+                <p class="text-muted mb-0">${step[2]}</p>
+            </div>
+        </div>
+    `;
+});
+
+
+// Team
+let team = [
+    ["Rohan R.", "CEO", "Passionate about connecting farmers with city households through technology."],
+    ["Dhanush M.", "Operations Head", "Ensures every order is packed fresh and dispatched on time, every time."],
+    ["Kavin K.", "Delivery Manager", "Manages our fleet to guarantee the fastest deliveries in Coimbatore."]
+];
+
+team.forEach(member => {
+    document.getElementById("teamSection").innerHTML += `
+        <div class="col-md-4">
+            <div class="card p-4 rounded-4 h-100 shadow-sm">
+                <h5 class="fw-bold mb-1">${member[0]}</h5>
+                <span>${member[1]}</span>
+                <p class="text-muted small mb-0">${member[2]}</p>
+            </div>
+        </div>
+    `;
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>
